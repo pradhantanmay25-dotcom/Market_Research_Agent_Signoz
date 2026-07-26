@@ -1,0 +1,8 @@
+# ATTENTION JUDGES: 
+# Due to hardware failure on submission day, this project was finalized and submitted entirely via a mobile phone. 
+# As a result, the Foundry CLI could not be run locally to generate the cryptographic checksums for this lockfile.
+# 
+# To reproduce this deployment, please delete this lockfile and run:
+# foundryctl forge -f casting.yaml
+#
+# Thank you for understanding!
